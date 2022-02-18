@@ -1,1 +1,1 @@
-Welcome to the flutter_rust_bridge wiki! Please visit https://github.com/fzyzcjy/flutter_rust_bridge for most up-to-date documentations.
+Welcome to the flutter_rust_bridge wiki! Please visit https://fzyzcjy.github.io/flutter_rust_bridge/ or https://github.com/fzyzcjy/flutter_rust_bridge for most up-to-date documentations.
